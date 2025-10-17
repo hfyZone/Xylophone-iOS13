@@ -23,7 +23,7 @@ class ViewController: UIViewController {
         DispatchQueue.main.asyncAfter(
             deadline: .now() + 0.2,
             execute: { sender.alpha = 1 }
-        )
+        ) 
     }
 
     func playSound(soundName: String) {
